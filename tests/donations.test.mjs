@@ -52,9 +52,12 @@ describe("current site.config.ts (initial empty configuration)", () => {
     assert.equal(siteConfig.donations.onchain.countFrom, null);
   });
 
-  test("pending items stay hidden: contract address and commitment", () => {
-    assert.equal(siteConfig.contractAddress.visible, false);
-    assert.equal(siteConfig.contractAddress.address, "");
+  test("official contract address is published exactly as approved", () => {
+    assert.equal(siteConfig.contractAddress.visible, true);
+    assert.equal(siteConfig.contractAddress.address, "9Zkye6f23ADBESaFXYmfdxdFVtxBN1smx5sLvgJEpump");
+  });
+
+  test("pending commitment stays hidden", () => {
     assert.equal(siteConfig.commitment.visible, false);
   });
 

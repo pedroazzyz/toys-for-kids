@@ -97,9 +97,9 @@ export const siteConfig = {
   // Only fill in and set visible: true after a responsible adult has validated and authorized it.
   // When visible, it becomes the main highlight at the top of the page (right under the headline).
   contractAddress: {
-    visible: false,
+    visible: true,
     label: "Official contract address (Solana)",
-    address: "",
+    address: "9Zkye6f23ADBESaFXYmfdxdFVtxBN1smx5sLvgJEpump",
     warning: "Always double-check the full address. We will never DM you first or ask for your wallet. Only trust the address shown here and on",
   },
 
