@@ -1,0 +1,54 @@
+{
+  "name": "Toys for Kids",
+  "url": "",
+  "description": "We're here to make Christmas a little better for children and families in need. A Solana-based charity initiative.",
+  "nav": [
+    { "label": "Home", "href": "#top" },
+    { "label": "Our Mission", "href": "#mission" },
+    { "label": "Updates", "href": "#updates" }
+  ],
+  "social": {
+    "x": {
+      "label": "X",
+      "handle": "@TFKcharity",
+      "url": "https://x.com/TFKcharity"
+    }
+  },
+  "hero": {
+    "headline": ["Small acts.", "Big smiles."],
+    "description": "We're here to make Christmas a little better for children and families in need.",
+    "label": "A Solana-based charity initiative.",
+    "cta": { "label": "Our mission", "href": "#mission" }
+  },
+  "progress": {
+    "heading": "Making Christmas brighter.",
+    "raisedLabel": "Total raised",
+    "donatedLabel": "Total donated"
+  },
+  "mission": {
+    "heading": "We do it for the kids.",
+    "items": [
+      {
+        "id": "toys",
+        "title": "Toys for Children",
+        "text": "Every child deserves the joy of opening a present on Christmas morning."
+      },
+      {
+        "id": "food",
+        "title": "Food for Families",
+        "text": "Helping families put food on the table this holiday season."
+      }
+    ]
+  },
+  "updates": {
+    "heading": "Latest updates",
+    "intro": "Every update links back to the original post on X.",
+    "emptyTitle": "Our journey is just beginning.",
+    "emptyCta": "Follow our updates on X."
+  },
+  "footer": {
+    "closing": "For the kids. Always.",
+    "copyrightHolder": "Toys for Kids",
+    "disclosure": "Toys for Kids is an independent, community-run charity initiative built on Solana. It is not affiliated with, sponsored by or endorsed by the Solana Foundation. Campaign figures are published only after each donation is verified. We will never ask you to connect a wallet or share a private key or seed phrase."
+  }
+}

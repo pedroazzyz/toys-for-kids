@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-fredoka), ui-rounded, "Arial Rounded MT Bold", system-ui, sans-serif;
+  --font-sans: var(--font-nunito), ui-rounded, system-ui, sans-serif;
+}
+
+@theme {
+  --color-ink: #151515;
+  --color-cherry: #e63b2e;
+  --color-pine: #1f9d55;
+  --color-sun: #ffc72c;
+  --color-sky: #2f7fe0;
+  --color-tangerine: #ff7a1f;
+  --color-lilac: #a97fe3;
+  --color-honey: #d99a5b;
+  --color-snow: #eef3f8;
+  --shadow-sticker: 4px 4px 0 0 #151515;
+  --shadow-sticker-lg: 7px 7px 0 0 #151515;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-sky);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--color-sun);
+  color: var(--color-ink);
+}
+
+@layer components {
+  /* Thick outline + offset shadow: the "sticker" look from the brand art */
+  .sticker {
+    border: 3px solid var(--color-ink);
+    box-shadow: var(--shadow-sticker-lg);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 3px solid var(--color-ink);
+    border-radius: 9999px;
+    padding: 0.8rem 1.6rem;
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.2;
+    box-shadow: var(--shadow-sticker);
+    transition:
+      transform 160ms ease,
+      box-shadow 160ms ease;
+  }
+  .btn:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 0 var(--color-ink);
+  }
+  .btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 0 var(--color-ink);
+  }
+  .btn-primary {
+    background: var(--color-cherry);
+    color: #ffffff;
+  }
+  .btn-secondary {
+    background: #ffffff;
+    color: var(--color-ink);
+  }
+  .btn-dark {
+    background: var(--color-ink);
+    color: #ffffff;
+  }
+  .btn-small {
+    padding: 0.5rem 1.1rem;
+    font-size: 1rem;
+  }
+
+  /* Candy-cane progress fill */
+  .candy-stripes {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      var(--color-cherry) 0 12px,
+      #ffffff 12px 24px
+    );
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

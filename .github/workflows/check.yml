@@ -1,0 +1,22 @@
+# Runs lint, type check and the production build on every push and pull request.
+# Cloudflare Pages does the actual deploy; this just flags problems early.
+name: Check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+      - run: npm ci || npm install
+      - run: npm run check
+      - name: Verify noindex and headers are in the export
+        run: |
+          grep -q 'noindex' out/index.html
+          grep -q 'X-Robots-Tag' out/_headers
